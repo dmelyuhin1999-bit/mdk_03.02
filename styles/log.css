@@ -7,6 +7,7 @@ main {
 
 .content {
     flex-direction: column;
+    display:block;
     justify-content: center;
     width: 20%;
     margin: 0 auto;
