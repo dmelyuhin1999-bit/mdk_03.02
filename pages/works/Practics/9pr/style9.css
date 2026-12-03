@@ -1,0 +1,164 @@
+body {
+    margin: 20px;
+    font-family: Arial, sans-serif;
+}
+
+.line li,
+.blocks div {
+    width: 50px;
+    height: 50px;
+    text-align: center;
+    line-height: 50px;
+    margin-right: 20px;
+}
+
+.line {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 20px 0;
+}
+
+.line li {
+    display: inline-block;
+    background-color: pink;
+}
+
+.links a {
+    display: block;
+    width: 160px;
+    padding: 8px 12px;
+    margin-bottom: 8px;
+    background-color: blue;
+    color: white;
+    text-decoration: none;
+}
+
+.blocks {
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.blocks div {
+    display: inline;
+    padding: 15px 20px;
+    background-color: red;
+    color: black;
+}
+
+.blocks .non {
+    display: none;
+}
+
+.links-markers {
+    margin-top: 20px;
+    margin-bottom: 25px;
+    padding: 10px 15px 10px 30px;
+    width: 150px;
+    background-color: black;
+}
+
+.links-markers a {
+    display: list-item;
+    margin-top: 8px;
+    color: white;
+}
+
+.links-markers a:first-child {
+    margin-top: 0;
+}
+
+.image {
+    width: 110px;
+    height: 85px;
+    border: 2px dashed red;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+    background-image: url("media/weather-sun.jpg");
+}
+
+.post1 .image {
+    float: left;
+    margin: 0 15px 10px 0;
+}
+
+.post2 .image {
+    float: right;
+    margin: 0 0 10px 15px;
+}
+
+.post1,
+.post2 {
+    background-color: #930303;
+    color: white;
+    padding: 15px;
+    margin-bottom: 20px;
+    overflow: hidden; 
+}
+
+.post1 h2,
+.post2 h2 {
+    margin-top: 0;
+}
+
+.weather {
+    width: 540px;
+    margin-top: 25px;
+    overflow: hidden;
+    font-family: Arial, sans-serif;
+}
+
+.weather-day {
+    width: 33.333%;
+    box-sizing: border-box;
+    text-align: center;
+    border-right: 2px solid white;
+}
+
+.weather-day:last-child {
+    border-right: none;
+}
+
+.weather-day:nth-child(1) {
+    float: left;
+}
+
+.weather-day:nth-child(2) {
+    float: left;
+}
+
+.weather-day:nth-child(3) {
+    float: right;
+}
+
+.weather-date {
+    background-color: #008eb0;
+    color: white;
+    padding: 6px 0;
+    font-size: 18px;
+}
+
+.weather-icon {
+    height: 90px;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+    margin: 10px auto;
+}
+
+.weather-day:nth-child(1) .weather-icon {
+    background-image: url("media/weather-sun.jpg");
+}
+
+.weather-day:nth-child(2) .weather-icon {
+    background-image: url("media/weather-snow.jpg");
+}
+
+.weather-day:nth-child(3) .weather-icon {
+    background-image: url("media/weather-blizzard.jpg");
+}
+
+.weather-temp {
+    font-size: 24px;
+    padding-bottom: 10px;
+}

@@ -1,0 +1,98 @@
+
+.block{
+    text-align: center;
+    border-radius: 8px;
+    transition: .2s linear;
+    background:rgb(189, 160, 123);
+    min-height: 150px;
+    overflow-wrap: break-word;
+    height: 300px;
+    width: 350px;
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 5%;
+}
+.blocknews{
+    justify-content: center;
+    display:flex;
+    gap:5%;
+    flex-wrap: wrap;
+    max-width: 1480px;       /* Ограничение под 4 карточки (350px * 4 + 20px * 3) */
+    width: 100%;             /* Чтобы на маленьких экранах контейнер адаптировался */
+    margin: 40px auto; 
+    color: rgba(94, 12, 12);
+}
+.avtor{
+    display:flex;
+    margin-top: auto;
+    margin-right: 25px;
+    margin-left: 25px ;
+    margin-bottom: 15px;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.avtor-png{
+    margin: 10px;
+    margin-right: 25px;
+    display:flex;
+    width: 10%;
+    align-items: center;
+    justify-content: center;
+}
+
+.buttonnews:hover {
+    box-shadow: 0 0 0 2px rgb(0, 0, 0), 0 0 0 4px rgba(189, 160, 123, 0.479);
+}
+
+.buttonnews{
+    margin-right: 25px;
+    margin-left: 25px ;
+    justify-content: center;
+    align-items: center;
+    display:block;
+    background-color: rgba(211, 200, 200, 0.589);
+    border-radius: 8px;
+}
+.buttonnews a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    padding: 0; 
+    text-decoration: none; 
+}
+.data{
+  font-size: 10px;
+  text-align: right;
+  margin-right: 10px;
+  color: rgba(94, 12, 12);
+}
+.block h2 {
+    display: -webkit-box;
+    -webkit-line-clamp: 3;        /* Максимальное количество строк заголовка (например, 3) */
+    -webkit-box-orient: vertical;  
+    overflow: hidden;             /* Прячет всё, что не поместилось */
+    margin: 10px;
+    line-clamp: 3;
+    font-size: 15px;
+}
+.avtor, .buttonnews, .data {
+    flex-shrink: 0; /* Элементы сохранят свой физический размер и не сплющатся */
+}
+.zag{
+    text-align: center;
+    height: 100px;
+    align-items: center;
+    display:flex;
+    justify-content: center;
+}
+hr{
+    border: none;               /* Убираем стандартную рамку */
+    height: 2px;                /* Задаем толщину линии */
+    background-color: #333;     /* Задаем цвет линии */
+}
+.nov{
+    text-align: center;
+
+}

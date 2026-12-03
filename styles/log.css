@@ -1,0 +1,20 @@
+.content {
+  display: flex;
+  flex-direction: column; /* Теперь элементы встанут друг под друга */
+  justify-content: center;
+  align-items: center;    /* Центрирует заголовок и форму по горизонтали */
+}
+.block {
+  display: flex;
+  flex-direction: column; /* Выстраивает поля ввода в столбик */
+  gap: 10px;              /* Расстояние между полями и кнопкой */
+  justify-content: center;
+  align-items: center;
+}
+input{
+     width: 200px;
+    padding: 10px;
+    gap: 10px;
+    flex-direction: column;
+    margin-bottom: 10px;
+}

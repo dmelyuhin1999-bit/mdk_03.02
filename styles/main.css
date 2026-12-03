@@ -1,0 +1,178 @@
+
+body, html {
+  height: 100%;
+  margin: 0;
+  font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.nameimg{
+    width: 10%;
+    display:flex;   
+}
+.name{
+  font-family: Arial, Helvetica, sans-serif;
+  width: 900px;
+  color: rgb(238, 201, 153);
+}
+.headerA{
+  
+  color: rgb(238, 201, 153);
+  font-family: Arial, Helvetica, sans-serif;
+  text-decoration: none;
+  transition: 0.4s ease; 
+}
+.headerA:hover{
+  
+  color: rgb(189, 160, 123);
+  text-shadow: 0 0 0 10px;
+
+}
+
+.naviks{
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  align-items: center;
+}
+.navigation{
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  font-size: 20px;
+  gap: 15px;
+}
+.mySkills p{
+  display: flex;
+  justify-content: center;
+}
+.kyrsi p{
+  display: flex;
+  justify-content: center;
+}
+.TYT_IMG{
+  width: 50%;
+  height: 100px;
+  background-color: black;
+  display: flex;
+}
+.reklama{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 10px;
+  border: solid 1px;
+  width: 100%;
+  height: 30%;
+}
+.naviks{
+  display: flex;
+  gap: 30px;
+}
+.headermain2{
+  width: 50%;
+  margin: 0;
+  font-size: 20px;
+  text-align: center;
+  padding: 5px;
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+
+  }
+body{
+  display: flex;
+  flex-direction: column;
+  background-color: rgba(211, 200, 200, 0.589);
+}
+.headermain{
+width: 50%;
+font-size: 20px;
+text-align: center;
+padding: 5px;
+margin: 0;
+}
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  background-color: rgb(94, 12, 12);
+  
+}
+footer {
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    align-content: flex-start;
+    display:flex;
+}
+
+main{
+  flex: 1 0 auto;
+  padding-bottom: 8px;        /* Пространство между текстом заголовка и линией */
+  border-bottom: 2px solid rgba(94, 12, 12); /* Полупрозрачная бежевая полоса */
+}
+.footermain{
+width: 70%;
+margin: 0;
+font-size: 10px;
+text-align: center;
+}
+.footermain2{
+width: 30%;
+gap:10px;
+align-items: center;
+display:flex;
+margin: 0;
+padding-right: 100px;
+}
+.button{
+    border-radius: 8px;
+    transition: .2s linear;
+    background:rgb(189, 160, 123);
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgba(94, 12, 12);
+    text-decoration: none;
+    padding: 10px 10px;
+    width:120px ;
+    height: 50px;
+    align-items: center;
+    display:Flex;
+    justify-content: center;
+
+}
+.button:hover {
+    box-shadow: 0 0 0 2px rgb(0, 0, 0), 0 0 0 4px rgba(189, 160, 123, 0.479);
+}
+a{
+  text-decoration: none;
+  color: rgba(94, 12, 12);
+}
+.buttonwork{
+    border-radius: 8px;
+    transition: .2s linear;
+    background:rgb(189, 160, 123);
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgba(94, 12, 12);
+    text-decoration: none;
+    padding: 10px 20px;
+    width:300px ;
+    height: 100px;
+    align-items: center;
+    display:Flex;
+    justify-content: center;
+
+}
+.buttonwork:hover {
+    box-shadow: 0 0 0 2px rgb(0, 0, 0), 0 0 0 4px rgba(189, 160, 123, 0.479);
+  }
+.navigationwork{
+  display: flex;
+  justify-content:center;
+  flex-wrap: wrap;
+  font-size: 30px;
+  align-items: center;
+
+
+}

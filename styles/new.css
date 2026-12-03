@@ -1,0 +1,50 @@
+.imgnew{
+    width: 30%;
+    padding-bottom: 8px;        /* Пространство между текстом заголовка и линией */
+    border-bottom: 2px solid rgba(94, 12, 12); /* Полупрозрачная бежевая полоса */
+    display:flex;
+}
+.zagolovok{
+    color: rgb(94, 12, 12); 
+    font-family: 'Times New Roman', Times, serif;
+}
+.podzagolovok{
+    color: rgba(73, 19, 19, 0.459); 
+    font-family: Arial, Helvetica, sans-serif;
+}
+.mainnew{
+    margin: 50px;
+    width: 70%;
+}
+.maintext{
+    font-family: Arial, Helvetica, sans-serif;
+    text-align:justify;
+    color: rgb(94, 12, 12); 
+}
+.data{
+    text-decoration: none;
+    color: rgba(94, 12, 12, 0.212);
+    font-size: 10px;
+    text-align: left;
+}
+p{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+.avtor{
+    display:flex;
+    margin-top: auto;
+    margin-right: 25px;
+    margin-left: 25px ;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.avtor-png{
+    margin: 10px;
+    margin-right: 25px;
+    display:flex;
+    width: 5%;
+    height: auto;
+    align-items: center;
+    justify-content: center;
+}

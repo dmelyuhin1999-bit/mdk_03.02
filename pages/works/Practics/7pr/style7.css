@@ -1,0 +1,89 @@
+/* Классы первых 10 абзацев */
+.align-box {
+    text-align: justify;
+}
+
+.indent-box {
+    text-indent: 35px;
+}
+
+.line-box {
+    line-height: 1.8;
+}
+
+.valign-box .va-demo {
+    vertical-align: super;
+}
+
+.word-box {
+    word-spacing: 10px;
+}
+
+.letter-box {
+    letter-spacing: 2px;
+}
+
+.space-box {
+    white-space: pre-line;
+}
+
+.ts-demo {
+    tab-size: 16;
+    font-family: inherit;
+    margin: 0;
+}
+
+.transform-box {
+    text-transform: capitalize;
+}
+
+.dir-box {
+    direction: rtl;
+}
+
+#bidi-para {
+    direction: rtl;
+    unicode-bidi: bidi-override;
+}
+
+#deco-para {
+    text-decoration: underline;
+}
+
+#quotes-para {
+    quotes: '«' '»';
+}
+
+#family-para {
+    font-family: "Times New Roman", Georgia, serif;
+}
+
+#style-para {
+    font-style: italic;
+}
+
+#variant-para {
+    font-variant: small-caps;
+}
+
+#weight-para {
+    font-weight: bold;
+}
+
+#size-para {
+    font-size: 20px;
+}
+
+#color-para {
+    color: #2e7d32;
+}
+
+#font-para {
+    font: italic bold 16px/1.5 Georgia, serif;
+}
+
+#extra-para {
+    text-indent: 30px;
+    line-height: 1.6;
+    color: #1565c0;
+}

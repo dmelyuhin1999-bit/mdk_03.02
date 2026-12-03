@@ -1,0 +1,42 @@
+
+
+.content {
+    display: flex;
+     flex-direction: column; /* Теперь элементы встанут друг под друга */
+     justify-content: center;
+    align-items: center;    /* Центрирует заголовок и форму по горизонтали */
+    flex-wrap: wrap;
+}
+input{
+    width: 200px;
+    padding: 10px;
+    gap: 10px;
+    flex-direction: column;
+    margin-bottom: 10px;
+    
+}
+
+.input{
+    padding: 10px;
+    gap: 10px;
+    display: flex;
+    flex-direction: column; /* Выстраивает поля ввода в столбик */        
+}
+
+p{
+    font-size: 10px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.obrabot{
+    display:flex;
+    gap: 10px;
+    width: 200px;
+    margin-left: 20px;
+}
+.obr{
+    width: 30px;
+    margin-left: 10px;
+}
+.baton{
+    margin-left: 10px;
+}
