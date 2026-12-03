@@ -2,14 +2,13 @@ main {
     display: flex;
     justify-content: center;
     align-items: center;
-    min-height: 70vh; /* Центрирует форму и по вертикали (при желании можно убрать) */
+    min-height: 70vh; 
 }
 
 .content {
     display: flex;
     flex-direction: column;
     justify-content: center;
-    align-items: center;
     width: 20%;
     margin: 0 auto;
     background-color: rgb(189, 160, 123);
@@ -32,7 +31,7 @@ main {
 }
 
 input {
-    box-sizing: border-box; /* Чтобы текстовые поля и кнопка «Войти» были ровно одной ширины */
+    box-sizing: border-box;
     width: 220px;
     padding: 10px;
 }
