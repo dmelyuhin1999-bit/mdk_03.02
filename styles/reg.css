@@ -1,42 +1,50 @@
-
-
 .content {
     display: flex;
-     flex-direction: column; /* Теперь элементы встанут друг под друга */
-     justify-content: center;
-    align-items: center;    /* Центрирует заголовок и форму по горизонтали */
-    flex-wrap: wrap;
-}
-input{
-    width: 200px;
-    padding: 10px;
-    gap: 10px;
     flex-direction: column;
-    margin-bottom: 10px;
-    
+    justify-content: center;
+    align-items: center;
+    width: 20%;
+    margin: 0 auto; 
+    background-color: rgb(189, 160, 123);
+    margin-top:10px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid rgba(94, 12, 12);
+    border-radius: 5px;
 }
 
-.input{
+.input {
     padding: 10px;
     gap: 10px;
     display: flex;
-    flex-direction: column; /* Выстраивает поля ввода в столбик */        
+    flex-direction: column;
+    align-items: center; 
 }
 
-p{
-    font-size: 10px;
+.input h1 {
+    text-align: center;
+}
+
+input {
+    box-sizing: border-box; 
+    width: 220px;
+    padding: 10px;
+}
+
+p {
+    font-size: 12px;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
 }
-.obrabot{
-    display:flex;
+
+.obrabot {
+    display: flex;
+    align-items: center; 
+    justify-content: space-between;
     gap: 10px;
-    width: 200px;
-    margin-left: 20px;
+    width: 220px;
 }
-.obr{
-    width: 30px;
-    margin-left: 10px;
-}
-.baton{
-    margin-left: 10px;
+
+.obr {
+    width: auto; 
+    margin: 0;
 }
