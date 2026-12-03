@@ -2,12 +2,11 @@ main {
     display: flex;
     justify-content: center;
     align-items: center;
-    min-height: 70vh; 
+    max-height: 70vh;
 }
 
 .content {
     flex-direction: column;
-    display:block;
     justify-content: center;
     width: 20%;
     margin: 0 auto;
